@@ -1,6 +1,6 @@
 {
  "soilTypes": "soil_types_crocker1962.geojson",
- "soilTypesUpdated": "2026-11-15",
+ "soilTypesUpdated": "2026-12-04",
  "bands": [
   {
    "band": 1,
@@ -100,7 +100,7 @@
   }
  ],
  "raster": "soilgrids_cambodia.tif",
- "rasterUpdated": "2026-11-15",
+ "rasterUpdated": "2026-12-04",
  "version": 1,
  "bbox": [
   102.3,
