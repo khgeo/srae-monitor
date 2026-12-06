@@ -4,6 +4,18 @@ A free, open-source crop-monitoring web app in the spirit of EOS Crop Monitoring
 
 **Language:** English / ខ្មែរ (switch at the top of the page) · **Help** button explains every feature.
 
+![Srae Monitor: NDVI history of a small paddy in Battambang, with productivity zones on the map](assets/screenshots/index-chart-zones.jpg)
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Trace field: one click inside a paddy outlines it from very-high-resolution imagery](assets/screenshots/trace-field.jpg) | ![Small field: Sentinel-2 pixel count and advice, mean computed from pixels fully inside the field](assets/screenshots/small-field.jpg) |
+| **Trace field** — click inside a paddy and its boundary follows the bunds; adjust *Tolerance*, *Add part*, then save and click the next plot. | **Small fields** — a 0.2 ha paddy covers ~20 Sentinel-2 pixels; the app shows how many lie fully inside and leaves edge pixels out of the mean. |
+| ![Soil tab: texture, pH, organic carbon and rice suitability from SoilGrids and the Crocker soil map](assets/screenshots/soil-tab.jpg) | <img src="assets/screenshots/khmer-phone.jpg" alt="The app in Khmer on a phone, tracing a field" width="260"> |
+| **Soil** — texture triangle, pH, organic carbon, nitrogen and CEC (SoilGrids 2.0) with suitability for the crop. | **ខ្មែរ on a phone** — the whole interface, Help included, is available in Khmer and works on small screens. |
+
+
 ## Features
 
 | | |
